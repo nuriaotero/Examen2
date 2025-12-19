@@ -1,0 +1,163 @@
+/* =====================
+   RESET BÁSICO
+   ===================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* =====================
+   ESTILOS GENERALES
+   ===================== */
+body {
+    background-color: #f0f4f8;
+    color: #333;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Centrado en pantallas grandes */
+@media (min-width: 900px) {
+    body {
+        max-width: 900px;
+        margin: auto;
+    }
+}
+
+/* =====================
+   ENCABEZADO
+   ===================== */
+header {
+    background-color: #4a90e2;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+h1, h2, h3 {
+    margin-bottom: 12px;
+}
+
+/* =====================
+   TEXTO
+   ===================== */
+p {
+    margin-bottom: 15px;
+}
+
+/* =====================
+   LISTAS
+   ===================== */
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin: 6px 0;
+}
+
+/* =====================
+   BOTONES
+   ===================== */
+button {
+    padding: 10px 18px;
+    margin: 10px 0;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #4a90e2;
+    color: white;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #357abd;
+}
+
+/* Botones full width en móvil */
+@media (max-width: 600px) {
+    button {
+        width: 100%;
+    }
+}
+
+/* =====================
+   FORMULARIO
+   ===================== */
+form {
+    max-width: 450px;
+    margin-bottom: 15px;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+input {
+    padding: 8px;
+    margin-top: 5px;
+    font-size: 1rem;
+}
+
+/* =====================
+   RESULTADO FORMULARIO
+   ===================== */
+#resultado {
+    margin-top: 10px;
+    padding: 12px;
+    background-color: #d9fdd3;
+    border-radius: 5px;
+}
+
+/* =====================
+   ACTOR LIST
+   ===================== */
+.actor_list {
+    display: none;
+    background-color: #e3e3e3;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+/* =====================
+   LISTA DE PAÍSES
+   ===================== */
+#listaPaises {
+    max-height: 300px;
+    overflow-y: auto;
+    padding-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* =====================
+   SEPARADORES
+   ===================== */
+hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid #ccc;
+}
+
+/* =====================
+   RESPONSIVE EXTRA
+   ===================== */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    header {
+        font-size: 1.2rem;
+    }
+}
